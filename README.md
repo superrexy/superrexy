@@ -1,5 +1,9 @@
-![superrexy's Stats](https://github-readme-stats.vercel.app/api?username=superrexy&theme=monokai&show_icons=true&hide_border=true&count_private=true)
+<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=66295097" target="_blank" style="display: block" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=66295097&image_size=auto&color_scheme=dark" width="771" height="auto">
+    <img alt="Dashboard stats of @superrexy" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=66295097&image_size=auto&color_scheme=light" width="771" height="auto">
+  </picture>
+</a>
 
-![superrexy's Streak](https://github-readme-streak-stats.herokuapp.com/?user=superrexy&theme=monokai&hide_border=true)
-
-![superrexy's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=superrexy&theme=monokai&show_icons=true&hide_border=true&layout=compact)
+# Contact
+You can contact me at: [bintangrezeka@gmail.com](mailto:bintangrezeka@gmail.com)
